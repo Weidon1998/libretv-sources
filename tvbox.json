@@ -4,7 +4,7 @@
       "key": "非凡资源",
       "name": "非凡资源",
       "type": 1,
-      "api": "https://ffzy5.tv/api.php/provide/vod/",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -28,8 +28,8 @@
       "filterable": 1
     },
     {
-      "key": "光速资源（仅分类）",
-      "name": "光速资源（仅分类）",
+      "key": "光速资源",
+      "name": "光速资源",
       "type": 1,
       "api": "https://api.guangsuapi.com/api.php/provide/vod/",
       "searchable": 1,
@@ -37,17 +37,8 @@
       "filterable": 1
     },
     {
-      "key": "极速资源（仅分类）",
-      "name": "极速资源（仅分类）",
-      "type": 1,
-      "api": "https://jszyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "虎牙资源（仅分类）",
-      "name": "虎牙资源（仅分类）",
+      "key": "虎牙资源",
+      "name": "虎牙资源",
       "type": 1,
       "api": "https://www.huyaapi.com/api.php/provide/vod/",
       "searchable": 1,
@@ -59,6 +50,15 @@
       "name": "无尽资源",
       "type": 1,
       "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "百度资源",
+      "name": "百度资源",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -86,6 +86,11 @@
       "name": "综合直播源-FreeTV",
       "type": 0,
       "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+    },
+    {
+      "name": "综合直播源-iptv-org国内",
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
     }
   ],
   "parses": [],
